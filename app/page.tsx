@@ -47,7 +47,7 @@ export default function Home() {
     try {
 
       const res = await fetch(
-        "http://localhost:3001/api/products"
+        "api/products"
       );
 
       const data = await res.json();
@@ -78,7 +78,7 @@ export default function Home() {
       setReservingId(warehouseId);
 
       const res = await fetch(
-        "http://localhost:3001/api/reservations",
+        "/api/reservations",
         {
           method: "POST",
 

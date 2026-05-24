@@ -36,7 +36,7 @@ export default function ReservationPage({
       const { id } = await params;
 
       const res = await fetch(
-        `http://localhost:3001/api/reservations/${id}`
+        `api/reservations/${id}`
       );
 
       const data = await res.json();
@@ -104,7 +104,7 @@ export default function ReservationPage({
     if (!reservation) return;
 
     const res = await fetch(
-      `http://localhost:3001/api/reservations/${reservation.id}/confirm`,
+      `/api/reservations/${reservation.id}/confirm`,
       {
         method: "POST",
       }
@@ -138,7 +138,7 @@ export default function ReservationPage({
     if (!reservation) return;
 
     const res = await fetch(
-      `http://localhost:3001/api/reservations/${reservation.id}/release`,
+      `/api/reservations/${reservation.id}/release`,
       {
         method: "POST",
       }
